@@ -4,7 +4,7 @@
  */
 
 // LGS 2026 sınav tarihi
-const LGS_DATE = new Date('2026-06-07T10:15:00+03:00');
+const LGS_DATE = new Date('2026-06-13T09:30:00+03:00');
 
 // Maksimum gün sayısı (365 günden başlayarak)
 const MAX_DAYS = 365;
