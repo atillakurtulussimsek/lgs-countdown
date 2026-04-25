@@ -1,6 +1,6 @@
 # lgs-countdown
 
-Liseye Geçiş Sınavı Geri Sayım / #LGS2026
+Liseye Geçiş Sınavı Geri Sayım / #LGS2026 
 
 ## Kurulum
 
